@@ -1,4 +1,4 @@
-# Hi, I'm Israel Yihun 👋
+# Hi, I'm Israel Yihun 
 
 ### 💻 Software Engineering Student | Frontend Developer
 
